@@ -105,7 +105,7 @@ fi
     proxy_set_header  X-Forwarded-Proto \$origin_scheme;
     proxy_set_header  X-Forwarded-Host  \$origin_host;
     proxy_set_header  Connection        "";
-    proxy_pass http://localhost:9001/;
+    proxy_pass http://127.0.0.1:9001/;
   }
 
   proxy_set_header X-Forwarded-Proto \$origin_scheme;
@@ -118,7 +118,7 @@ fi
   # }
 
   location / {
-    proxy_pass http://localhost:5100/;
+    proxy_pass http://127.0.0.1:5100/;
     proxy_http_version 1.1;
     proxy_set_header Upgrade \$http_upgrade;
     proxy_set_header Connection "upgrade";
@@ -127,7 +127,7 @@ fi
   }
 
   location /sockjs/ {
-    proxy_pass http://localhost:5100/sockjs/;
+    proxy_pass http://127.0.0.1:5100/sockjs/;
     proxy_http_version 1.1;
     proxy_set_header Upgrade \$http_upgrade;
     proxy_set_header Connection "upgrade";
@@ -139,7 +139,7 @@ fi
     proxy_set_header Connection "upgrade";
     proxy_cache_bypass \$http_upgrade;
     proxy_set_header  Host \$host;
-    proxy_pass http://localhost:1880/flows;
+    proxy_pass http://127.0.0.1:1880/flows;
   }
 
   location /nginx/ {
@@ -162,7 +162,7 @@ fi
     proxy_set_header  X-Forwarded-Proto \$origin_scheme;
     proxy_set_header  X-Forwarded-Host  \$origin_host;
     proxy_set_header  Connection        "";
-    proxy_pass http://localhost:5100/b6;
+    proxy_pass http://127.0.0.1:5100/b6;
   }
 
   location /api/v6 {
@@ -175,7 +175,7 @@ fi
     proxy_set_header  X-Forwarded-Proto \$origin_scheme;
     proxy_set_header  X-Forwarded-Host  \$origin_host;
     proxy_set_header  Connection        "";
-    proxy_pass http://localhost:5100/api/v6;
+    proxy_pass http://127.0.0.1:5100/api/v6;
   }
 
   location /v2/c/ {
@@ -188,11 +188,11 @@ fi
     proxy_set_header  X-Forwarded-Proto \$origin_scheme;
     proxy_set_header  X-Forwarded-Host  \$origin_host;
     proxy_set_header  Connection        "";
-    proxy_pass http://localhost:5100/v2/c/;
+    proxy_pass http://127.0.0.1:5100/v2/c/;
   }
 
   location /v7 {
-    proxy_pass http://localhost:5100/v7;
+    proxy_pass http://127.0.0.1:5100/v7;
     proxy_http_version 1.1;
     proxy_set_header Upgrade \$http_upgrade;
     proxy_set_header Connection "upgrade";
