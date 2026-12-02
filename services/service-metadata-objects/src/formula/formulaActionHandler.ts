@@ -139,6 +139,10 @@ export class FormulaActionHandler{
             if (!tempFieldConfig) {
                 // 不是对象上的字段，则直接退出，这里注意公式中引用零代码中的字段的话，公式中字段名需要手动加上__c后缀（因为用户填写的api名称不带__c，是内核会自动加后缀），否则会找不到
                 // throw new Error(`computeFormulaVarAndQuotes:Can't find the field '${varItem}' on the object '${tempObjectConfig.name}' for the formula var '${formulaVar}'`);
+                if (tempObjectConfig.name !== objectConfig.name) {
+                    // 引用对象上暂时找不到该字段，可能是由尚未加载的软件包扩展出来的字段，登记后等引用对象变更时重算，见 #8368
+                    await Register.add(this.broker, {key: this.cacherKey(getDynamicCalcMapCacherKey(tempObjectConfig.name, objectConfig.name)), data: {objectApiName: objectConfig.name}}, {})
+                }
                 return ;
             }
             let isFormulaType = tempFieldConfig.type === "formula";
@@ -364,8 +368,9 @@ export class FormulaActionHandler{
         for (const objectName in recalcObjects) {
             if (Object.prototype.hasOwnProperty.call(recalcObjects, objectName)) {
                 const recalcObjectConfig = recalcObjects[objectName];
-                await this.addFormulaMetadata(recalcObjectConfig, recalcObjectConfig.datasource);
+                // 先删除登记再重算，重算时如果引用的字段仍未就绪会重新登记，不能被这里删掉
                 await Register.delete(this.broker, this.cacherKey(getDynamicCalcMapCacherKey(objectConfig.name, objectName)))
+                await this.addFormulaMetadata(recalcObjectConfig, recalcObjectConfig.datasource);
                 // await this.broker.call('metadata.delete', {key: this.cacherKey(getDynamicCalcMapCacherKey(objectConfig.name, objectName))}, {meta: {}})
             }
         }
