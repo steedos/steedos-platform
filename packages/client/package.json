@@ -1,6 +1,6 @@
 {
   "name": "@steedos/client",
-  "version": "3.0.15-beta.57",
+  "version": "3.0.15-beta.60",
   "description": "client lib for steedos",
   "main": "lib/index.js",
   "scripts": {
@@ -16,8 +16,8 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@steedos/filters": "3.0.15-beta.57",
+    "@steedos/filters": "3.0.15-beta.60",
     "node-fetch": "^3.2.10"
   },
-  "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86"
+  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
 }

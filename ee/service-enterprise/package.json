@@ -1,7 +1,7 @@
 {
   "name": "@steedos/service-enterprise",
   "main": "package.service.js",
-  "version": "3.0.15-beta.57",
+  "version": "3.0.15-beta.60",
   "repository": "https://github.com/steedos/steedos-platform.git",
   "description": "",
   "author": "steedos",
@@ -10,7 +10,7 @@
     "@steedos-labs/analytics": "^3.1.2",
     "@steedos-labs/plugin-print-template": "^3.0.3",
     "@steedos-labs/plugin-workflow": "^3.0.125",
-    "@steedos/ee_branding": "3.0.15-beta.57",
+    "@steedos/ee_branding": "3.0.15-beta.60",
     "@steedos/service-license": "^3.0.2",
     "mssql": "^11.0.1",
     "oracledb": "^6.8.0"
@@ -19,5 +19,5 @@
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86"
+  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
 }

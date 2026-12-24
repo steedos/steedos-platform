@@ -1,16 +1,16 @@
 {
   "name": "@steedos/migrate",
-  "version": "3.0.15-beta.57",
+  "version": "3.0.15-beta.60",
   "description": "Migration scripts for steedos",
   "main": "index.js",
   "license": "MIT",
   "dependencies": {
-    "@steedos/service-package-registry": "3.0.15-beta.57",
+    "@steedos/service-package-registry": "3.0.15-beta.60",
     "migrate": "^1.6.2",
     "mongodb": "^3.7.3"
   },
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86"
+  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
 }

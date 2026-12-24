@@ -1,6 +1,6 @@
 {
     "name": "@steedos/service-object-graphql",
-    "version": "3.0.15-beta.57",
+    "version": "3.0.15-beta.60",
     "main": "package.service.js",
     "publishConfig": {
         "access": "public"
@@ -14,12 +14,12 @@
     "description": "steedos package",
     "repository": {},
     "license": "MIT",
-    "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86",
+    "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d",
     "dependencies": {
-        "@steedos/filters": "3.0.15-beta.57",
-        "@steedos/i18n": "3.0.15-beta.57",
-        "@steedos/objectql": "3.0.15-beta.57",
-        "@steedos/service-object-mixin": "3.0.15-beta.57",
+        "@steedos/filters": "3.0.15-beta.60",
+        "@steedos/i18n": "3.0.15-beta.60",
+        "@steedos/objectql": "3.0.15-beta.60",
+        "@steedos/service-object-mixin": "3.0.15-beta.60",
         "graphql": "^15.8.0",
         "graphql-parse-resolve-info": "^4.12.3",
         "moleculer": "^0.14.35",

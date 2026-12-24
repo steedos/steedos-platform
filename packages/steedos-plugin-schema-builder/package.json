@@ -1,6 +1,6 @@
 {
   "name": "@steedos/steedos-plugin-schema-builder",
-  "version": "3.0.15-beta.57",
+  "version": "3.0.15-beta.60",
   "description": "Add Schema Builder to Steedos Object Manager.",
   "main": "index.js",
   "author": "",
@@ -9,5 +9,5 @@
     "access": "public"
   },
   "homepage": "https://github.com/steedos/steedos-platform/tree/master/packages/steedos-plugin-schema-builder",
-  "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86"
+  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
 }

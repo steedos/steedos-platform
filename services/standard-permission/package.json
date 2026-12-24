@@ -1,6 +1,6 @@
 {
     "name": "@steedos/standard-permission",
-    "version": "3.0.15-beta.57",
+    "version": "3.0.15-beta.60",
     "main": "package.service.js",
     "publishConfig": {
         "access": "public"
@@ -11,7 +11,7 @@
     "description": "steedos package",
     "repository": {},
     "license": "MIT",
-    "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86",
+    "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d",
     "dependencies": {
         "clone": "^2.1.2"
     }

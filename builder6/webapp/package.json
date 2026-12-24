@@ -1,6 +1,6 @@
 {
   "name": "@steedos/webapp",
-  "version": "3.0.15-beta.57",
+  "version": "3.0.15-beta.60",
   "files": [
     "dist"
   ],
@@ -75,7 +75,7 @@
     "access": "public"
   },
   "repository": "https://github.com/steedos/app-builder/tree/master/apps/accounts",
-  "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86",
+  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d",
   "dependencies": {
     "@steedos-widgets/amis-object": "^6.10.54-beta.28",
     "autoprefixer": "^10.4.23"

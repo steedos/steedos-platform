@@ -1,6 +1,6 @@
 {
   "name": "@steedos/ai",
-  "version": "3.0.15-beta.57",
+  "version": "3.0.15-beta.60",
   "main": "dist/index.js",
   "license": "MIT",
   "files": [
@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^2.0.52",
-    "@steedos/objectql": "3.0.15-beta.57",
+    "@steedos/objectql": "3.0.15-beta.60",
     "ai": "^5.0.71",
     "openai": "^6.8.1"
   },
@@ -29,7 +29,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86",
+  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d",
   "devDependencies": {
     "@types/node": "^18.0.3",
     "typescript": "5.7.3"

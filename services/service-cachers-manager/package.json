@@ -1,18 +1,18 @@
 {
   "name": "@steedos/service-cachers-manager",
-  "version": "3.0.15-beta.57",
+  "version": "3.0.15-beta.60",
   "main": "package.service.js",
   "license": "MIT",
   "scripts": {
     "build": "rm -rf ./lib && tsc"
   },
   "dependencies": {
-    "@steedos/cachers": "3.0.15-beta.57",
-    "@steedos/metadata-registrar": "3.0.15-beta.57",
-    "@steedos/utils": "3.0.15-beta.57"
+    "@steedos/cachers": "3.0.15-beta.60",
+    "@steedos/metadata-registrar": "3.0.15-beta.60",
+    "@steedos/utils": "3.0.15-beta.60"
   },
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "7866c739e0d51a300e598b9df77ccffc6f86be86"
+  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
 }
