@@ -8629,9 +8629,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@steedos-labs/plugin-workflow@npm:^3.0.123":
-  version: 3.0.123
-  resolution: "@steedos-labs/plugin-workflow@npm:3.0.123"
+"@steedos-labs/plugin-workflow@npm:^3.0.125":
+  version: 3.0.125
+  resolution: "@steedos-labs/plugin-workflow@npm:3.0.125"
   dependencies:
     formidable: ^2.1.5
     graphql-parse-resolve-info: ^4.12.3
@@ -8639,14 +8639,14 @@ __metadata:
     jszip: ^3.10.1
     lodash: ^4.17.21
     node-schedule: ^2.0.0
-  checksum: a0af040e4fe0d1b6215baf93e8a3f3e37836ba5ad5f57fbe35a30690771a558a1ca088111d6619b38b408ca7b717133bc03c28bc658bc3548130e5211c3ff648
+  checksum: 0862a4726dacfd3044da2748000587d11649c4800071aee67eac51b3e83a6a16c1eec0e9b3fdce02ee926fb2a196caea59db11ddc30a377035c7ae041b5cba8c
   languageName: node
   linkType: hard
 
-"@steedos-widgets/amis-object@npm:^6.10.54-beta.25":
-  version: 6.10.54-beta.25
-  resolution: "@steedos-widgets/amis-object@npm:6.10.54-beta.25"
-  checksum: e0c9250e741a6e330692ad825af6b7ada87f64086c1c75563f16f8cbbd0bae286739582c8f3a42c491e47a5bcc0c0d2f9c49cf88260bd801ef8587f4a01935f3
+"@steedos-widgets/amis-object@npm:^6.10.54-beta.28":
+  version: 6.10.54-beta.28
+  resolution: "@steedos-widgets/amis-object@npm:6.10.54-beta.28"
+  checksum: 279c36bbd2433038886e5b88c97e32b3f887e766c42ddb0ec1d029016f9601a75a82d216ac8b589317f7b0a52dd735762afc082076aa0386417326f78f6005e1
   languageName: node
   linkType: hard
 
@@ -9340,7 +9340,7 @@ __metadata:
   dependencies:
     "@steedos-labs/analytics": ^3.1.2
     "@steedos-labs/plugin-print-template": ^3.0.3
-    "@steedos-labs/plugin-workflow": ^3.0.123
+    "@steedos-labs/plugin-workflow": ^3.0.125
     "@steedos/ee_branding": 3.0.15-beta.57
     "@steedos/service-license": ^3.0.2
     mssql: ^11.0.1
@@ -9745,7 +9745,7 @@ __metadata:
     "@material-ui/icons": ^4.4.1
     "@material-ui/styles": ^4.4.1
     "@salesforce-ux/design-system": 2.28.1
-    "@steedos-widgets/amis-object": ^6.10.54-beta.25
+    "@steedos-widgets/amis-object": ^6.10.54-beta.28
     "@tailwindcss/typography": ^0.5.19
     "@tailwindui/react": ^0.1.1
     "@types/node": ^14.14.19
