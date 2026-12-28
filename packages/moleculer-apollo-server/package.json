@@ -1,6 +1,6 @@
 {
 	"name": "@steedos/moleculer-apollo-server",
-	"version": "3.0.15-beta.60",
+	"version": "3.0.15-beta.61",
 	"description": "Apollo GraphQL server for Moleculer API Gateway",
 	"main": "index.js",
 	"scripts": {
@@ -57,5 +57,5 @@
 		"lodash": "^4.17.21",
 		"object-hash": "^2.2.0"
 	},
-	"gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
+	"gitHead": "7bce3fc280acba19cab9fdf9384f4ac24b0fb556"
 }

@@ -1,15 +1,15 @@
 {
   "name": "@steedos/data-import",
-  "version": "3.0.15-beta.60",
+  "version": "3.0.15-beta.61",
   "main": "package.service.js",
   "license": "MIT",
   "scripts": {
     "build": "rm -rf ./lib && tsc"
   },
   "dependencies": {
-    "@steedos/metadata-api": "3.0.15-beta.60",
-    "@steedos/metadata-core": "3.0.15-beta.60",
-    "@steedos/objectql": "3.0.15-beta.60",
+    "@steedos/metadata-api": "3.0.15-beta.61",
+    "@steedos/metadata-core": "3.0.15-beta.61",
+    "@steedos/objectql": "3.0.15-beta.61",
     "bson": "4.6.4",
     "csvtojson": "~2.0.10",
     "dotenv-flow": "^3.1.0",
@@ -22,5 +22,5 @@
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
+  "gitHead": "7bce3fc280acba19cab9fdf9384f4ac24b0fb556"
 }

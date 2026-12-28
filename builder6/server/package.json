@@ -1,6 +1,6 @@
 {
   "name": "@steedos/server",
-  "version": "3.0.15-beta.60",
+  "version": "3.0.15-beta.61",
   "description": "",
   "author": "",
   "license": "AGPL-3.0-only",
@@ -53,12 +53,12 @@
     "@nestjs/serve-static": "^5.0.0",
     "@nestjs/swagger": "^11.1.9",
     "@nestjs/websockets": "^11.1.9",
-    "@steedos/ai": "3.0.15-beta.60",
-    "@steedos/auth": "3.0.15-beta.60",
-    "@steedos/objectql": "3.0.15-beta.60",
-    "@steedos/service-community": "3.0.15-beta.60",
-    "@steedos/service-enterprise": "3.0.15-beta.60",
-    "@steedos/webapp": "3.0.15-beta.60",
+    "@steedos/ai": "3.0.15-beta.61",
+    "@steedos/auth": "3.0.15-beta.61",
+    "@steedos/objectql": "3.0.15-beta.61",
+    "@steedos/service-community": "3.0.15-beta.61",
+    "@steedos/service-enterprise": "3.0.15-beta.61",
+    "@steedos/webapp": "3.0.15-beta.61",
     "@types/multer": "^1.4.12",
     "aws-sdk": "^2.1692.0",
     "axios": "^1.13.2",
@@ -137,5 +137,5 @@
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
+  "gitHead": "7bce3fc280acba19cab9fdf9384f4ac24b0fb556"
 }

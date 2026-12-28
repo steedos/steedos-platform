@@ -1,6 +1,6 @@
 {
   "name": "@steedos/auth",
-  "version": "3.0.15-beta.60",
+  "version": "3.0.15-beta.61",
   "main": "lib/index.js",
   "scripts": {
     "watch": "tsc --watch",
@@ -12,9 +12,9 @@
     "access": "public"
   },
   "dependencies": {
-    "@steedos/cachers": "3.0.15-beta.60",
-    "@steedos/objectql": "3.0.15-beta.60",
-    "@steedos/utils": "3.0.15-beta.60",
+    "@steedos/cachers": "3.0.15-beta.61",
+    "@steedos/objectql": "3.0.15-beta.61",
+    "@steedos/utils": "3.0.15-beta.61",
     "bcryptjs": "^2.4.3",
     "cookies": "^0.8.0",
     "express": "^5.1.0",
@@ -26,5 +26,5 @@
   "devDependencies": {
     "typescript": "5.7.3"
   },
-  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
+  "gitHead": "7bce3fc280acba19cab9fdf9384f4ac24b0fb556"
 }

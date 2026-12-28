@@ -1,6 +1,6 @@
 {
   "name": "@steedos/service-metadata-triggers",
-  "version": "3.0.15-beta.60",
+  "version": "3.0.15-beta.61",
   "description": "",
   "main": "lib/triggers2.service.js",
   "scripts": {
@@ -31,5 +31,5 @@
   "publishConfig": {
     "access": "public"
   },
-  "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
+  "gitHead": "7bce3fc280acba19cab9fdf9384f4ac24b0fb556"
 }

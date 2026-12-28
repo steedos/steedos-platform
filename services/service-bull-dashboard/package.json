@@ -1,6 +1,6 @@
 {
     "name": "@steedos/service-bull-dashboard",
-    "version": "3.0.15-beta.60",
+    "version": "3.0.15-beta.61",
     "description": "",
     "main": "package.service.js",
     "license": "MIT",
@@ -9,10 +9,10 @@
     },
     "dependencies": {
         "@bull-board/express": "^6.14.0",
-        "@steedos/auth": "3.0.15-beta.60",
-        "@steedos/router": "3.0.15-beta.60",
-        "@steedos/service-package-loader": "3.0.15-beta.60",
+        "@steedos/auth": "3.0.15-beta.61",
+        "@steedos/router": "3.0.15-beta.61",
+        "@steedos/service-package-loader": "3.0.15-beta.61",
         "bullmq": "^5.62.0"
     },
-    "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
+    "gitHead": "7bce3fc280acba19cab9fdf9384f4ac24b0fb556"
 }

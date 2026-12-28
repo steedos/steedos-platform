@@ -1,6 +1,6 @@
 {
     "name": "@steedos/standard-object-database",
-    "version": "3.0.15-beta.60",
+    "version": "3.0.15-beta.61",
     "main": "package.service.js",
     "publishConfig": {
         "access": "public"
@@ -10,13 +10,13 @@
     ],
     "description": "steedos package",
     "dependencies": {
-        "@steedos/metadata-core": "3.0.15-beta.60",
-        "@steedos/moleculer-bullmq": "3.0.15-beta.60",
-        "@steedos/service-object-mixin": "3.0.15-beta.60",
+        "@steedos/metadata-core": "3.0.15-beta.61",
+        "@steedos/moleculer-bullmq": "3.0.15-beta.61",
+        "@steedos/service-object-mixin": "3.0.15-beta.61",
         "amis-formula": "~6.3.0",
         "clone": "^2.1.2"
     },
     "repository": {},
     "license": "MIT",
-    "gitHead": "c36b9c7128a8779d671863c24a61df3547fc233d"
+    "gitHead": "7bce3fc280acba19cab9fdf9384f4ac24b0fb556"
 }
