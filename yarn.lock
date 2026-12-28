@@ -8629,9 +8629,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@steedos-labs/plugin-workflow@npm:^3.0.125":
-  version: 3.0.125
-  resolution: "@steedos-labs/plugin-workflow@npm:3.0.125"
+"@steedos-labs/plugin-workflow@npm:^3.0.126":
+  version: 3.0.126
+  resolution: "@steedos-labs/plugin-workflow@npm:3.0.126"
   dependencies:
     formidable: ^2.1.5
     graphql-parse-resolve-info: ^4.12.3
@@ -8639,7 +8639,7 @@ __metadata:
     jszip: ^3.10.1
     lodash: ^4.17.21
     node-schedule: ^2.0.0
-  checksum: 0862a4726dacfd3044da2748000587d11649c4800071aee67eac51b3e83a6a16c1eec0e9b3fdce02ee926fb2a196caea59db11ddc30a377035c7ae041b5cba8c
+  checksum: 8c5360490c75d07bfe9d7ddd748f3c08a9c5a0f163cb8e0a90d95633569e92eb8338ca4e3bf705029d3696ea45e1d32f6137eae1fe007ca84325fc3629c6af3b
   languageName: node
   linkType: hard
 
@@ -9340,7 +9340,7 @@ __metadata:
   dependencies:
     "@steedos-labs/analytics": ^3.1.2
     "@steedos-labs/plugin-print-template": ^3.0.3
-    "@steedos-labs/plugin-workflow": ^3.0.125
+    "@steedos-labs/plugin-workflow": ^3.0.126
     "@steedos/ee_branding": 3.0.15-beta.60
     "@steedos/service-license": ^3.0.2
     mssql: ^11.0.1
